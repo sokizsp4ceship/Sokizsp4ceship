@@ -25,6 +25,8 @@
 </tr>
 </table>
   <p align="center"> 
+
+    
 <img src="https://dghuy.carrd.co/assets/images/image03.png?v=a210bc2f" width="650"> 
     
 Ɩıŋƙ⳽
