@@ -29,7 +29,7 @@
     
 Ɩıŋƙ⳽
 
-[新book](https://sokistroszpac3ysh1p.atabook.org/?page=1)ㅤ..ㅤ[strawpage](https://sokistro.straw.page/)ㅤ..ㅤ[gimmick replies](https://sok1g1mmickreply.straw.page/)
+[新book](https://sokistroszpac3ysh1p.atabook.org/?page=1)ㅤ..ㅤ[strawpage](https://sokztroz.straw.page/)ㅤ..ㅤ[gimmick replies](https://sok1g1mmickreply.straw.page/)
 
 <p align="center">
 <img src="https://file.garden/aD-jsL8SzQvp8mjK/image_2026-10-16_123318674.png" width="650">
